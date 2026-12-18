@@ -1,0 +1,6 @@
+*.exe
+archive/
+journal.jsonl
+state.json
+urls.txt
+__pycache__/
